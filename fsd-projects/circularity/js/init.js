@@ -102,8 +102,6 @@ circles.push(circle);
             circle.y = 0
            }
 
-           else if( circle.y > canvas.height ){
-            circle.y = 0
            }
 
            
